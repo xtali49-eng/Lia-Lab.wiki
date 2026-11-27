@@ -115,137 +115,140 @@ Cómo resolverla en ~20 minutos (pasos prácticos para hacerla rápido sin produ
 
 1. Martes · Primer aniversario de la segunda cafetería
 
-Canal y formato: Instagram carrusel (5 diapositivas)
+* Canal y formato: Instagram carrusel (5 diapositivas)
 
-Ángulo o gancho: "Hace un año abrimos nuestra segunda cafetería. Hay algo que queremos saber."
+* Qué mostrar o escribir:
+ Ángulo o gancho: "Hace un año abrimos nuestra segunda cafetería. Hay algo que queremos saber."
 
-Qué mostrar o escribir:
+
 
 Diapositiva 1
 
-Texto: "1 año de nuestra segunda cafetería"
-Fondo: foto exterior o algún rincón reconocible del espacio.
+* Texto: "1 año de nuestra segunda cafetería"
+* Fondo: foto exterior o algún rincón reconocible del espacio.
 
 Diapositiva 2
 
-Foto de la barra, máquina de espresso o estantería.
-Texto: "Doce meses preparando café todos los días."
+* Foto de la barra, máquina de espresso o estantería.
+* Texto: "Doce meses preparando café todos los días."
 
 Diapositiva 3
 
-Foto de bolsas de café en exhibición.
-Texto: "También ha sido un punto de encuentro para quienes se llevan café a casa."
+* Foto de bolsas de café en exhibición.
+* Texto: "También ha sido un punto de encuentro para quienes se llevan café a casa."
 
 Diapositiva 4
 
-Detalle del lugar (tazas, barra, menú, letrero).
-Texto: "Gracias por acompañarnos durante este primer año."
+* Detalle del lugar (tazas, barra, menú, letrero).
+* Texto: "Gracias por acompañarnos durante este primer año."
 
 Diapositiva 5
 
-Fondo simple.
-Texto: "¿Qué es lo primero que piensas cuando visitas esta cafetería?"
-Invitación a responder en comentarios.
+* Fondo simple.
+* Texto: "¿Qué es lo primero que piensas cuando visitas esta cafetería?"
+* Invitación a responder en comentarios.
 
 Cómo resolverla en ~20 minutos:
 
-Buscar 4 fotos ya existentes de la cafetería.
-Agregar textos breves en Canva.
-Escribir un copy de 3-4 líneas agradeciendo el primer año.
-Cerrar con la pregunta para fomentar comentarios.
+* Buscar 4 fotos ya existentes de la cafetería.
+* Agregar textos breves en Canva.
+* Escribir un copy de 3-4 líneas agradeciendo el primer año.
+* Cerrar con la pregunta para fomentar comentarios.
 2. Miércoles · Boletín semanal
 
-Canal y formato: Correo electrónico
+* Canal y formato: Correo electrónico
 
-Ángulo o gancho: "Lo más importante de esta semana en Tostadores del Valle"
+* Ángulo o gancho: "Lo más importante de esta semana en Tostadores del Valle"
 
-Qué mostrar o escribir:
+* Qué mostrar o escribir:
 
-Bloque 1
+* Bloque 1
 
-Imagen: foto del tostador o área de producción.
-Título: "Un año de nuestra segunda cafetería"
-Texto breve agradeciendo a quienes han visitado el espacio.
+* Imagen: foto del tostador o área de producción.
+* Título: "Un año de nuestra segunda cafetería"
+* Texto breve agradeciendo a quienes han visitado el espacio.
 
-Bloque 2
+* Bloque 2
 
-Imagen de una bolsa o empaque.
-Título: "Mañana llega Sierra Norte"
-Texto:
-Edición limitada.
-200 bolsas disponibles.
-Presentación de 250 g.
-Precio: $210.
+* Imagen de una bolsa o empaque.
+* Título: "Mañana llega Sierra Norte"
+* Texto:
+* Edición limitada.
+* 200 bolsas disponibles.
+* Presentación de 250 g.
+* Precio: 10.
 
-Bloque 3
+* Bloque 3
 
-Pregunta para respuesta directa al correo:
-"¿Compras normalmente café de 250 g o de 1 kg para tu casa?"
+* Pregunta para respuesta directa al correo:
+ "¿Compras normalmente café de 250 g o de 1 kg para tu casa?"
 
 Cómo resolverla en ~20 minutos:
 
-Reutilizar dos imágenes ya existentes.
-Redactar tres bloques de máximo 60 palabras.
-Añadir botón a la tienda para el lote cuando esté disponible.
-Enviar en formato simple, sin diseño complejo.
+* Reutilizar dos imágenes ya existentes.
+* Redactar tres bloques de máximo 60 palabras.
+* Añadir botón a la tienda para el lote cuando esté disponible.
+* Enviar en formato simple, sin diseño complejo.
 3. Jueves · Lanzamiento de Sierra Norte
 
-Canal y formato: Instagram publicación estática
+* Canal y formato: Instagram publicación estática
 
-Ángulo o gancho: "Ya está disponible Sierra Norte"
+* Ángulo o gancho: "Ya está disponible Sierra Norte"
 
-Qué mostrar o escribir:
+* Qué mostraranal y formato: Instagram publicación estática
 
-Imagen
+* Ángulo o o escribir:
 
-Foto limpia de la bolsa.
-Texto sobre la imagen:
-Sierra Norte
-Edición limitada
-250 g
-$210
+* Imagen
 
-Copy sugerido "Hoy llega Sierra Norte a la tienda en línea y cafeterías.
+* Foto limpia de la bolsa.
+* Texto sobre la imagen:
+* Sierra Norte
+* Edición limitada
+* 250 g
+* 10
 
-Es una edición limitada de 200 bolsas de 250 g.
+* Copy sugerido "Hoy llega Sierra Norte a la tienda en línea y cafeterías.
 
-Si te gusta probar cafés distintos a lo largo del año, esta es una buena oportunidad para conocer este lote."
+* Es una edición limitada de 200 bolsas de 250 g.
 
-Cierre "¿Tú sueles repetir el mismo café o te gusta cambiar de vez en cuando?"
+* Si te gusta probar cafés distintos a lo largo del año, esta es una buena oportunidad para conocer este lote."
+
+* Cierre "¿Tú sueles repetir el mismo café o te gusta cambiar de vez en cuando?"
 
 Cómo resolverla en ~20 minutos:
 
-Tomar o reutilizar fotografía de producto sobre fondo limpio.
-Colocar cuatro líneas de texto en Canva.
-Redactar un copy corto enfocado en disponibilidad, sin lenguaje de venta agresiva.
+* Tomar o reutilizar fotografía de producto sobre fondo limpio.
+* Colocar cuatro líneas de texto en Canva.
+* Redactar un copy corto enfocado en disponibilidad, sin lenguaje de venta agresiva.
 4. Jueves · Stories para acompañar el lanzamiento
 
-Canal y formato: Instagram Stories (4 historias)
+* Canal y formato: Instagram Stories (4 historias)
 
-Ángulo o gancho: "Queremos conocer tus hábitos de compra de café"
+* Ángulo o gancho: "Queremos conocer tus hábitos de compra de café"
 
-Qué mostrar o escribir:
+* Qué mostrar o escribir:
 
-Story 1
+* Story 1
 
 Foto de bolsas de 250 g y 1 kg.
 Texto:
 "Cuando compras café para casa, ¿qué tamaño eliges más seguido?"
 
-Story 2
+* Story 2
 
 Encuesta:
 250 g
 1 kg
 
-Story 3
+* Story 3
 
 Imagen de Sierra Norte.
 Texto:
 "Esta semana llegó Sierra Norte."
 "Edición limitada de 200 bolsas."
 
-Story 4
+* Story 4
 
 Sticker de encuesta:
 "¿Te gusta probar lotes nuevos?"
@@ -265,36 +268,36 @@ Canal y formato: Instagram carrusel (6 diapositivas)
 
 Qué mostrar o escribir:
 
-Diapositiva 1
+* Diapositiva 1
 
 Título:
 "El recorrido de una bolsa de café"
 
-Diapositiva 2
+* Diapositiva 2
 
 Café verde.
 Texto:
 "Todo empieza con el café sin tostar."
 
-Diapositiva 3
+* Diapositiva 3
 
 Tostador.
 Texto:
 "Después pasa por el proceso de tueste."
 
-Diapositiva 4
+* Diapositiva 4
 
 Café tostado.
 Texto:
 "Se deja listo para empaque."
 
-Diapositiva 5
+* Diapositiva 5
 
 Área de embolsado o etiquetado.
 Texto:
 "Cada bolsa se prepara para llegar a tienda o a tu casa."
 
-Diapositiva 6
+* Diapositiva 6
 
 Bolsa terminada.
 Pregunta:
@@ -302,14 +305,14 @@ Pregunta:
 
 Cómo resolverla en ~20 minutos:
 
-Buscar fotografías del proceso que ya existan en el archivo.
-Escribir una frase por imagen.
-Mantener diseño uniforme en Canva.
-Publicar con copy corto explicando que es un vistazo rápido al proceso.
-Por qué estas 5 piezas tienen sentido para esta semana
-Aprovechan los dos hitos reales de la semana: el aniversario y la llegada de Sierra Norte.
-Reutilizan fotografías que normalmente ya existen en operación.
-Mantienen el foco en proceso y conversación con la comunidad, que son los formatos que mejor han funcionado.
-Evitan promociones, descuentos y mensajes de venta directa.
-No requieren fotos de personas ni información adicional que no está confirmada en tu contexto.
-Todas pueden producirse en una sola sesión de trabajo de aproximadamente 1.5 a 2 horas para dejar la semana completa programada.
+* Buscar fotografías del proceso que ya existan en el archivo.
+* Escribir una frase por imagen.
+* Mantener diseño uniforme en Canva.
+* Publicar con copy corto explicando que es un vistazo rápido al proceso.
+* Por qué estas 5 piezas tienen sentido para esta semana
+* Aprovechan los dos hitos reales de la semana: el aniversario y la llegada de Sierra Norte.
+* Reutilizan fotografías que normalmente ya existen en operación.
+* Mantienen el foco en proceso y conversación con la comunidad, que son los formatos que mejor han funcionado.
+* Evitan promociones, descuentos y mensajes de venta directa.
+* No requieren fotos de personas ni información adicional que no está confirmada en tu contexto.
+* Todas pueden producirse en una sola sesión de trabajo de aproximadamente 1.5 a 2 horas para dejar la semana completa programada.
