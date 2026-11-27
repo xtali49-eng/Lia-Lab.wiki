@@ -90,7 +90,8 @@ Sábado
 * Añadir una frase breve por imagen.
 * Mantener el enfoque educativo que ya ha funcionado para la marca y cerrar con una pregunta que incentive comentarios.
 
-**Segundo Promtp **
+**Segundo Promtp**
+
 cambie el prompt para conservar el nivel de detalle y el uso de recursos existentes para resolver cada pieza en unos 20 minutos, pero reforzando explícitamente ese enfoque rápido, recordando que el fin de semana no tiene eventos y evitando que se inventen datos que no vienen en la ficha, como el origen del lote.
 
 Rol: Eres un estratega de contenido especializado en marcas de especialidad y comercio electrónico con enfoque práctico para equipos pequeños.
