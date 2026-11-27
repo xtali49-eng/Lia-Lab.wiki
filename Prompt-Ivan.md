@@ -229,78 +229,81 @@ Cómo resolverla en ~20 minutos:
 
 * Qué mostrar o escribir:
 
-* Story 1
+Story 1
 
-Foto de bolsas de 250 g y 1 kg.
-Texto:
+* Foto de bolsas de 250 g y 1 kg.
+* Texto:
 "Cuando compras café para casa, ¿qué tamaño eliges más seguido?"
 
-* Story 2
+Story 2
 
-Encuesta:
+* Encuesta:
 250 g
 1 kg
 
-* Story 3
+Story 3
 
-Imagen de Sierra Norte.
-Texto:
+* Imagen de Sierra Norte.
+* Texto:
 "Esta semana llegó Sierra Norte."
 "Edición limitada de 200 bolsas."
 
-* Story 4
+Story 4
 
-Sticker de encuesta:
+* Sticker de encuesta:
 "¿Te gusta probar lotes nuevos?"
-Sí / Prefiero mi favorito de siempre
+* Sí / Prefiero mi favorito de siempre
 
 Cómo resolverla en ~20 minutos:
 
-Reutilizar fotos de producto.
-Montar las historias directamente en Instagram.
-Usar únicamente stickers nativos.
-Sin edición adicional.
+* Reutilizar fotos de producto.
+* Montar las historias directamente en Instagram.
+* Usar únicamente stickers nativos.
+* Sin edición adicional.
 5. Sábado · Del café verde a la bolsa
 
-Canal y formato: Instagram carrusel (6 diapositivas)
 
+* Canal y formato: Instagram carrusel (6 diapositivas)
+
+* Qué mostrar o escribir:
 Ángulo o gancho: "Así se prepara una bolsa antes de llegar a tu casa"
 
-Qué mostrar o escribir:
 
-* Diapositiva 1
 
-Título:
+Diapositiva 1
+
+* Título:
 "El recorrido de una bolsa de café"
 
-* Diapositiva 2
+Diapositiva 2
 
-Café verde.
-Texto:
+* Café verde.
+* Texto:
 "Todo empieza con el café sin tostar."
 
-* Diapositiva 3
+Diapositiva 3
 
-Tostador.
-Texto:
+* Tostador.
+* Texto:
 "Después pasa por el proceso de tueste."
 
-* Diapositiva 4
+Diapositiva 4
 
-Café tostado.
-Texto:
+* Café tostado.
+* Texto:
 "Se deja listo para empaque."
 
-* Diapositiva 5
+Diapositiva 5
 
-Área de embolsado o etiquetado.
-Texto:
+* Área de embolsado o etiquetado.
+* Tarea de embolsado o etiquetado.
+* Texto:
 "Cada bolsa se prepara para llegar a tienda o a tu casa."
 
-* Diapositiva 6
+Diapositiva 6
 
-Bolsa terminada.
-Pregunta:
+* Bolsa terminada.
+* Pregunta:
 "¿Qué parte del proceso te gustaría ver con más detalle?"
 
 Cómo resolverla en ~20 minutos:
